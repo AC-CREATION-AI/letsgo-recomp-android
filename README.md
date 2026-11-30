@@ -1,5 +1,7 @@
 # Let's Go Eevee · Android
 
+> **Project discontinued.** This fork is no longer maintained.
+
 [![CI](https://github.com/AC-CREATION-AI/letsgo-recomp-android/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/AC-CREATION-AI/letsgo-recomp-android/actions/workflows/ci.yml)
 
 An experimental, unofficial Android port of **Pokémon: Let's Go, Eevee!**, based on
